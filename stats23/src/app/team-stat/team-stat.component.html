@@ -1,0 +1,23 @@
+<div class="flex items-center justify-center bg-blue-100 mx-auto flex-col border-b border-gray-500">
+    <nav class="w-[80%] flex justify-between items-center h-10">
+        <div class="w-[100%] flex justify-between bg-blue-100">
+            <div class="flex">
+                <img class="h-6 w-6" [src]="result?.response?.team?.logo" alt="">
+                <h3 class="uppercase text-md font-semibold">{{result?.response?.team?.name}}</h3>
+            </div>
+            <p class="text-gray-600">{{result?.parameters?.season}}</p>
+        </div>
+    </nav>
+    <div class="flex w-[80%] justify-between">
+        <div class="flex">
+            <img class="h-6 w-6" [src]="result?.response?.league?.flag">
+            <p>{{result?.response?.league?.name}}</p>
+        </div>
+        <p>{{result?.response?.league?.country}}</p>
+    </div>
+</div>
+<div class="flex items-center justify-center mx-auto flex-col">
+    <div class="w-[80%]">
+        <p><span class="text-blue-800">Form: </span>{{result?.response?.form}}</p>
+    </div>
+</div>
